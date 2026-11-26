@@ -2,7 +2,7 @@
 <phpunit bootstrap="config/login_authenticator.php" colors="true">
     <testsuites>
         <testsuite name="Furni.shop login">
-            <directory>tests</directory>
+            <directory>tests/PHPUnit</directory>
         </testsuite>
     </testsuites>
 </phpunit>
